@@ -32,6 +32,13 @@ dependencies are not shipped with the site.
 
 Each vendor directory contains the corresponding upstream license text.
 
+### Three.js and Google Draco glTF decoder (reliquary-app)
+
+- Three.js: https://github.com/mrdoob/three.js (version 0.174.0, MIT) — bundled locally in `static/games/reliquary-app/assets/three-*.js`
+- Google Draco glTF decoder: https://github.com/google/draco (Apache-2.0, redistributed from `three@0.174.0/examples/jsm/libs/draco/gltf/`) — bundled locally in `static/games/reliquary-app/draco/`
+
+All 3D models, textures, audio synthesis, and puzzle logic in `static/games/reliquary-app/` are shipped locally with zero external network requests.
+
 ## Bundled data
 
 ### SCOWL / English Speller Database word list
